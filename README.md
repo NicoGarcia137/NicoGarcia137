@@ -1,11 +1,10 @@
 <div align="center">
 
-# Hi, I'm Franco Nicolas Garcia 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f3e55,100:d9806a&height=200&section=header&text=Franco%20Nicolas%20Garcia&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Full%20Stack%20Developer&descSize=20&descAlignY=58" alt="Franco Nicolas Garcia" width="100%" />
 
-### Senior Full Stack Developer · React & Laravel
+<a href="https://github.com/NicoGarcia137"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D9806A&center=true&vCenter=true&width=640&lines=React+%C2%B7+TypeScript+%C2%B7+Laravel;Building+web+products+for+government%2C+HR+and+enterprise;Mar+del+Plata%2C+Argentina+%F0%9F%87%A6%F0%9F%87%B7+%C2%B7+Open+to+remote+work" alt="Typing SVG" /></a>
 
-Building web products for government, HR and enterprise clients.
-Based in Mar del Plata, Argentina 🇦🇷 · Open to remote work 🌎
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-franconicolas--garcia-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/franconicolas-garcia/)
 [![Email](https://img.shields.io/badge/Email-franconicolas.garcia@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:franconicolas.garcia@gmail.com)
@@ -68,12 +67,6 @@ Based in Mar del Plata, Argentina 🇦🇷 · Open to remote work 🌎
 ![Stats](https://github-readme-stats.vercel.app/api?username=NicoGarcia137&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NicoGarcia137&layout=compact&theme=tokyonight&hide_border=true)
 
-</div>
-
----
-
-<div align="center">
-
-📫 **Let's talk:** [LinkedIn](https://www.linkedin.com/in/franconicolas-garcia/) · [franconicolas.garcia@gmail.com](mailto:franconicolas.garcia@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d9806a,100:2f3e55&height=100&section=footer" alt="" width="100%" />
 
 </div>
