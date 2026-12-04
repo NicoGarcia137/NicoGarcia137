@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2f3e55,100:d9806a&height=200&section=header&text=Franco%20Nicolas%20Garcia&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Full%20Stack%20Developer&descSize=20&descAlignY=58" alt="Franco Nicolas Garcia" width="100%" />
 
-<a href="https://github.com/NicoGarcia137"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=D9806A&center=true&vCenter=true&width=640&lines=React+%C2%B7+TypeScript+%C2%B7+Laravel;Building+web+products+for+government%2C+HR+and+enterprise;Mar+del+Plata%2C+Argentina+%F0%9F%87%A6%F0%9F%87%B7+%C2%B7+Open+to+remote+work" alt="Typing SVG" /></a>
+<a href="https://github.com/NicoGarcia137"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=D9806A&center=true&vCenter=true&width=800&height=40&lines=React+%C2%B7+TypeScript+%C2%B7+Laravel;Web+products+for+government%2C+HR+and+enterprise;Mar+del+Plata%2C+Argentina+%F0%9F%87%A6%F0%9F%87%B7+%C2%B7+Open+to+remote+work" alt="Typing SVG" /></a>
 
 <br/>
 
